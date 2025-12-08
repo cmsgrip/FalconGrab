@@ -1,0 +1,8 @@
+[00:00:03.037] Server  LOG      ✓ Ready in 2.2s
+[00:00:06.358] Server  LOG      ○ Compiling / ...
+[00:00:10.244] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:10.467] Server  ERROR   (node:12208) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[00:00:11.117] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:32.385] Browser WARN    You may test your Stripe.js integration over HTTP. However, live Stripe.js integrations must use HTTPS.
+[00:00:50.264] Browser LOG     PaymentMethod created: {"allow_redisplay":"unspecified","billing_details":{"address":{"city":null,"country":null,"line1":null,"line2":null,"postal_code":"24242","state":null},"email":null,"name":null,"phone":null,"tax_id":null},"card":{"brand":"visa","checks":{"address_line1_check":null,"address_postal_code_check":null,"cvc_check":null},"country":"US","display_brand":"visa","exp_month":4,"exp_year":2042,"funding":"credit","generated_from":null,"last4":"4242","networks":{"available":["visa"],"preferred":null},"regulated_status":"unregulated","three_d_secure_usage":{"supported":true},"wallet":null},"created":1764274943,"customer":null,"id":"pm_1SYBhrRxWKrrtIE2Hm7VsTfb","livemode":false,"object":"payment_method","radar_options":{},"type":"card"}

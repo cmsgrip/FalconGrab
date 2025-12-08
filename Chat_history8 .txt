@@ -1,0 +1,75 @@
+
+ ███            █████████  ██████████ ██████   ██████ █████ ██████   █████ █████
+░░░███         ███░░░░░███░░███░░░░░█░░██████ ██████ ░░███ ░░██████ ░░███ ░░███
+  ░░░███      ███     ░░░  ░███  █ ░  ░███░█████░███  ░███  ░███░███ ░███  ░███
+    ░░░███   ░███          ░██████    ░███░░███ ░███  ░███  ░███░░███░███  ░███
+     ███░    ░███    █████ ░███░░█    ░███ ░░░  ░███  ░███  ░███ ░░██████  ░███
+   ███░      ░░███  ░░███  ░███ ░   █ ░███      ░███  ░███  ░███  ░░█████  ░███
+ ███░         ░░█████████  ██████████ █████     █████ █████ █████  ░░█████ █████
+░░░            ░░░░░░░░░  ░░░░░░░░░░ ░░░░░     ░░░░░ ░░░░░ ░░░░░    ░░░░░ ░░░░░
+
+╭───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Gemini 3 is now available.                                                                                                                                                                                    │
+│ Join the waitlist at https://goo.gle/enable-preview-features                                                                                                                                                  │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Tips for getting started:
+1. Ask questions, edit files, or run commands.
+2. Be specific for the best results.
+3. /help for more information.
+╭───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  ReadManyFiles Will attempt to read and concatenate files using patterns:                                                                                                                                   │
+│                                                                                                                                                                                                               │
+│ ### ReadManyFiles Result (Target Dir: `C:\Users\MuhammadUmair\Projects\momipro`)                                                                                                                              │
+│                                                                                                                                                                                                               │
+│ Successfully read and concatenated content from **1 file(s)**.                                                                                                                                                │
+│                                                                                                                                                                                                               │
+│ **Processed Files:**                                                                                                                                                                                          │
+│ - `Chat_history7 .txt`                                                                                                                                                                                        │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+> @Chat_history7\ .txt
+
+✦ It seems there was an error with the previous command. I'll try checking the Git status again to see if the project is ready to be pushed to GitHub.
+╭───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ✓  Shell git status [current working directory C:\Users\MuhammadUmair\Projects\momipro] (This command will check the current Git status of the project, showing untracked files, changes, and whether it's a… │
+│                                                                                                                                                                                                               │
+│ fatal: not a git repository (or any of the parent directories): .git                                                                                                                                          │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+✦ The git status command failed because this project is not yet a Git repository.
+
+  To get it ready for GitHub, I need to:
+   1. Initialize a new Git repository.
+   2. Add all the project files to it.
+   3. Create an initial commit.
+
+  I will start by initializing the repository.
+╭───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ⊶  Shell git init [current working directory C:\Users\MuhammadUmair\Projects\momipro] (This command will initialize a new, empty Git repository in the current project directory. This is the first step to … │
+│                                                                                                                                                                                                               │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+⠹ Initializing Git Repository (esc to cancel, 0s)
+
+ Using: 1 GEMINI.md file
+╭───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ >   Type your message or @path/to/file                                                                                                                                                                        │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+ ~\Projects\momipro                                                                                 no sandbox (see /docs)                                                                                  auto
+C:\Users\MuhammadUmair\AppData\Roaming\npm\node_modules\@google\gemini-cli\node_modules\@lydell\node-pty\windowsPtyAgent.js:93
+            throw new Error('Cannot resize a pty that has already exited');
+            ^
+
+Error: Cannot resize a pty that has already exited
+    at WindowsPtyAgent.resize (C:\Users\MuhammadUmair\AppData\Roaming\npm\node_modules\@google\gemini-cli\node_modules\@lydell\node-pty\windowsPtyAgent.js:93:19)
+    at WindowsTerminal.<anonymous> (C:\Users\MuhammadUmair\AppData\Roaming\npm\node_modules\@google\gemini-cli\node_modules\@lydell\node-pty\windowsTerminal.js:131:26)
+    at Object.run (C:\Users\MuhammadUmair\AppData\Roaming\npm\node_modules\@google\gemini-cli\node_modules\@lydell\node-pty\windowsTerminal.js:167:50)
+    at C:\Users\MuhammadUmair\AppData\Roaming\npm\node_modules\@google\gemini-cli\node_modules\@lydell\node-pty\windowsTerminal.js:73:32
+    at Array.forEach (<anonymous>)
+    at Socket.<anonymous> (C:\Users\MuhammadUmair\AppData\Roaming\npm\node_modules\@google\gemini-cli\node_modules\@lydell\node-pty\windowsTerminal.js:68:42)
+    at Socket.emit (node:events:530:35)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+
+Node.js v22.17.0
+
+C:\Users\MuhammadUmair\Projects\momipro>
