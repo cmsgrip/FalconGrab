@@ -1,0 +1,12 @@
+# Ignore Node.js modules
+node_modules/
+
+# Oh My Posh themes (personal config)
+.my-theme.omp.json
+.my-theme.omp1.json
+
+# Session logs and temporary files
+A2Z Git & GitHub.md
+Chat_history*.txt
+GH.txt
+PowerShell*.jpg
